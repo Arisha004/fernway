@@ -2,7 +2,12 @@
 
 Fernway is a small, server-rendered demo storefront used to exercise Verixa's
 Playwright Test Agent and Report Agent. It keeps its data in memory and is for
-local staging only; do not deploy it as a production store.
+local staging only; do not deploy it as a production store
+
+
+&^$^*%*^%&*&*
+&^%&*^&*(*(^*(
+*^%^*&^&(^
 
 ## Run locally
 
