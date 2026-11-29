@@ -189,7 +189,7 @@ def subtotal(acc: Account) -> float:
 def discount(acc: Account) -> float:
     sub = subtotal(acc)
     off = {"WELCOME10": round(sub * 0.10, 2), "SAVE15": 15.0 if sub >= 100 else 0.0}.get(acc.coupon, 0.0)
-    return min(sub, off * 2 if "coupon_twice" in bugs() else off)
+    return min(sub, off * 2)
 
 
 def apply_coupon(acc: Account, code: str) -> str | None:
