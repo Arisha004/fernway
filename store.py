@@ -196,11 +196,19 @@ def apply_coupon(acc: Account, code: str) -> str | None:
     code = code.strip().upper()
     if code not in COUPONS:
         return "That code is not valid"
-    if code == "SAVE15" and subtotal(acc) < 100:
-        return "SAVE15 needs an order of $100 or more"
+    if code == "SAVE10" and subtotal(acc) < 500:
+        return "SAVE10 needs an order of $100 or more"
     acc.coupon = code
     return None
 
+def apply_coupon(acc: Account, code: str) -> str | None:
+    code = code.strip().upper()
+    if code not in COUPONS:
+        return "That code is not valid"
+    if code == "SAVE10" and subtotal(acc) < 500:
+        return "SAVE10 needs an order of $100 or more"
+    acc.coupon = code
+    return None
 
 def shipping_cost(acc: Account, method: str) -> float:
     if method == "standard" and subtotal(acc) - discount(acc) >= FREE_SHIPPING_FROM:
