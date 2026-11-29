@@ -19,7 +19,7 @@ FREE_SHIPPING_FROM = 75.0
 SHIPPING = {"standard": ("Standard (3-5 days)", 5.99), "express": ("Express (1-2 days)", 14.99)}
 EMAIL = re.compile(r"[^@\s]+@[^@\s]+\.[A-Za-z]{2,}")
 POSTAL = re.compile(r"[A-Za-z0-9 -]{3,10}")
-
+POSTAL1 = re.compile(r"[A-Za-z0-9 -]{3,10}")
 
 @dataclass
 class Product:
